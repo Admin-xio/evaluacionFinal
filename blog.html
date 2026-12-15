@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Dulce Locura - Blog</title>
+</head>
+<body class="pagina-blog d-flex flex-column min-vh-100">
+    <!-- 1. NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-mug-hot"></i> Dulce Locura
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-3 gap-2">
+                    <li class="nav-item"><a class="nav-link text-secondary" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold text-dark" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5 flex-grow-1">        
+        <!-- Encabezado -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold display-6 text-dark">NUESTRO BLOG DULCE Y CAFETERO</h1>
+            <p class="text-muted">Artículos, recetas artesanales, guías de maridaje y secretos sobre repostería y café peruano.</p>
+        </div>
+        <div class="row g-4">           
+            <!-- COLUMNA IZQUIERDA: ÚLTIMAS ENTRADAS (8 columnas) -->
+            <div class="col-lg-8">
+                <h5 class="fw-bold mb-3">Últimas Entradas</h5>
+                <!-- 2. TARJETA HORIZONTAL 1 -->
+                <div class="card border-0 shadow-sm mb-4 tarjeta-blog overflow-hidden">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-5">
+                            <img src="img/milhojas.jpg" class="img-fluid w-100 h-100 imagen-blog" alt="milhojas">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold mb-2">Milhojas artesanal de fresas y crema pastelera</h5>
+                                <p class="card-text text-muted small mb-3">Descubre cómo logramos las capas doradas perfectas de hojaldre artesanal combinadas con crema pastelera de vainilla, fresas frescas seleccionadas y el toque ideal de un café pasado suave.</p>
+                                <p class="text-muted small mb-3"><i class="fa-thin fa-calendar-clock"></i> Publicado el 15 de Octubre, 2026</p>
+                                <!-- Botón contextual primario -->
+                                <a href="#" class="btn btn-primary btn-sm px-3">Leer Artículo Completo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2. TARJETA HORIZONTAL 2 -->
+                <div class="card border-0 shadow-sm mb-4 tarjeta-blog overflow-hidden">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-5">
+                            <img src="img/mousse-lucuma.jpg" class="img-fluid w-100 h-100 imagen-blog" alt="mousse-lucuma">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body p-4">
+                                <h5 class="card-title fw-bold mb-2">Mousse cremoso de lúcuma peruana con cacao.</h5>
+                                <p class="card-text text-muted small mb-3">Conoce la preparación de nuestro postre estrella elaborado con pulpa natural de lúcuma de los valles peruanos, base húmeda de cacao y notas que realzan un espresso intenso.</p>
+                                <p class="text-muted small mb-3"><i class="fa-thin fa-calendar-clock"></i> Publicado el 1 de Noviembre, 2026</p>
+                                <!-- Botón contextual secundario -->
+                                <a href="#" class="btn btn-outline-secondary btn-sm px-3">Leer Artículo Completo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- COLUMNA DERECHA: BARRA LATERAL / SIDEBAR (4 columnas) -->
+            <aside class="col-lg-4">               
+                <!-- 3. BLOQUE SIDEBAR: TEMAS FRECUENTES -->
+                <div class="card border-0 shadow-sm p-4 mb-4 bg-white">
+                    <h6 class="fw-bold mb-3">Temas Frecuentes</h6>
+                    <div class="d-grid gap-2">
+                        <a href="#" class="btn btn-outline-secondary btn-sm text-start d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <span>Repostería Artesanal (14 artículos)</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm text-start d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Maridaje Dulce y Café (8 artículos)</span>
+                        </a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm text-start d-flex align-items-center gap-2">
+                            <i class="fa-solid fa-house"></i>
+                            <span>Barismo en Casa (21 artículos)</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 4. BLOQUE SIDEBAR: SOBRE NUESTRA PASIÓN -->
+                <div class="card border-0 shadow-sm p-4 bg-white">
+                    <h6 class="fw-bold mb-2 d-flex align-items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>Sobre Nuestra Pasión</span>
+                    </h6>
+                    <p class="text-muted small mb-0">Somos un equipo de pasteleros artesanales y baristas dedicados a crear postres inolvidables y compartir la riqueza del café peruano de altura.</p>
+                </div>
+            </aside>
+        </div>
+    </main>
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <small class="text-white-50"><i class="fa-solid fa-mug-hot"></i> Dulce Locura — Pasión por los postres y el buen café.</small>
+    </footer>
+</body>
+</html>

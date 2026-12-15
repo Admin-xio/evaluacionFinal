@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Dulce Locura - Nosotros</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="pagina-nosotros" data-bs-spy="scroll" data-bs-target="#menu-lateral" data-bs-offset="100" tabindex="0">
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-2 sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-mug-hot"></i> Dulce Locura
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link text-muted" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- ENCABEZADO -->
+    <header class="container text-center my-5">
+        <h1 class="fw-bold text-uppercase">Sobre Nosotros</h1>
+        <p class="text-muted">Combinamos el aroma del buen café con la magia de la repostería artesanal en un espacio cálido.</p>
+    </header>
+    <!-- CONTENIDO PRINCIPAL CON SCROLLSPY -->
+    <main class="container mb-5">
+        <div class="row g-4">           
+            <!-- COLUMNA IZQUIERDA: NAVEGACIÓN LATERAL Y COLLAPSE -->
+            <div class="col-md-4 col-lg-3">
+                <div class="sticky-top" style="top: 80px;">
+                    <div id="menu-lateral" class="list-group shadow-sm mb-3">
+                        <a class="list-group-item list-group-item-action" href="#historia">
+                            <i class="fa-regular fa-rectangle-list me-2"></i> Historia
+                        </a>
+                        <a class="list-group-item list-group-item-action" href="#pilares">
+                            <i class="fa-regular fa-lightbulb me-2"></i> Pilares
+                        </a>
+                        <a class="list-group-item list-group-item-action" href="#equipo">
+                            <i class="fa-solid fa-users me-2"></i> Equipo
+                        </a>
+                    </div>
+                    <button class="btn btn-primary w-100 d-flex justify-content-center align-items-center gap-2" 
+                            type="button" data-bs-toggle="collapse" data-bs-target="#infoTrazabilidad" 
+                            aria-expanded="false" aria-controls="infoTrazabilidad">
+                        <i class="fa-solid fa-chevron-down small"></i> Trazabilidad del Grano (Collapse)
+                    </button>
+                    <div class="collapse mt-2" id="infoTrazabilidad">
+                        <div class="card card-body small text-muted shadow-sm">
+                            Trabajamos directamente con fincas ubicadas entre los 1,600 y 2,100 m s. n. m., asegurando un proceso transparente desde la cosecha hasta el tueste.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- COLUMNA DERECHA: SECCIONES -->
+            <div class="col-md-8 col-lg-9">               
+                <!-- 1. SECCIÓN HISTORIA -->
+                <section id="historia" class="card border-0 shadow-sm p-4 mb-5 seccion-scroll">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-6">
+                            <img src="img/capuccino.jpg" 
+                                 class="img-fluid rounded-3 img-historia" alt="Productor de café en finca">
+                        </div>
+                        <div class="col-lg-6">
+                            <h3 class="fw-bold mb-3">Nuestra Historia</h3>
+                            <p class="text-muted small">
+                                Nacimos con la ilusión de unir dos grandes pasiones: el café de especialidad y los postres hechos en casa, cuidando cada detalle desde el origen hasta tu mesa.
+                            </p>
+                            <p class="text-muted fst-italic small mb-0">
+                                “Un buen café y un postre artesanal no solo endulzan el día, también crean momentos inolvidables.”
+                            </p>
+                        </div>
+                    </div>                
+                </section>
+                <!-- 2. SECCIÓN PILARES -->
+                <section id="pilares" class="mb-5 seccion-scroll">
+                    <h4 class="fw-bold mb-4">Nuestros Pilares</h4>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <div class="card h-100 text-center p-4 border-light shadow-sm">
+                                <div class="card-body d-flex flex-column align-items-center justify-content-center p-0">
+                                    <i class="fa-solid fa-circle-check text-success fs-3 mb-3"></i>
+                                    <h6 class="fw-bold">Calidad en cada bocado</h6>
+                                    <p class="text-muted small mb-0">Postres horneados al día y café de especialidad en cada taza.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 text-center p-4 border-light shadow-sm">
+                                <div class="card-body d-flex flex-column align-items-center justify-content-center p-0">
+                                    <i class="fa-solid fa-user-group text-primary fs-3 mb-3"></i>
+                                    <h6 class="fw-bold">Origen y Sabor</h6>
+                                    <p class="text-muted small mb-0">Trato directo con agricultores de café y proveedores de cacao fino.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 text-center p-4 border-light shadow-sm">
+                                <div class="card-body d-flex flex-column align-items-center justify-content-center p-0">
+                                    <i class="fa-solid fa-heart text-danger fs-3 mb-3"></i>
+                                    <h6 class="fw-bold">Momentos Dulces</h6>
+                                    <p class="text-muted small mb-0">El lugar ideal para compartir una buena charla acompañada de algo rico.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- 3. SECCIÓN EQUIPO -->
+                <section id="equipo" class="seccion-scroll">
+                    <h4 class="fw-bold mb-4">Nuestro Equipo</h4>
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card h-100 text-center p-4 border-light shadow-sm">
+                                <div class="card-body d-flex flex-column align-items-center">
+                                    <img src="img/chica.jpg" 
+                                         class="rounded-circle img-equipo mb-3" alt="Sofía Mendoza">
+                                    <h6 class="fw-bold mb-1">Daniela Rojas</h6>
+                                    <p class="text-muted small mb-0">Chef pastelera y diseñadora de posres</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 text-center p-4 border-light shadow-sm">
+                                <div class="card-body d-flex flex-column align-items-center">
+                                    <img src="img/chico.jpg" 
+                                         class="rounded-circle img-equipo mb-3" alt="Diego Quispe">
+                                    <h6 class="fw-bold mb-1">Victor Rodriguez</h6>
+                                    <p class="text-muted small mb-0">Especialista en barismo y extracción de café</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <small class="text-white-50"><i class="fa-solid fa-mug-hot"></i> Dulce Locura — Pasión por los postres y el buen café.</small>
+    </footer>
+</body>
+</html>

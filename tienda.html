@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Dulce Locura - Tienda</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+  <body class="pagina-tienda d-flex flex-column min-vh-100">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-mug-hot"></i> Dulce Locura
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-3 mb-2 mb-lg-0 gap-lg-2">
+                    <li class="nav-item"><a class="nav-link text-secondary" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold text-dark" aria-current="page" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5 flex-grow-1">
+      <!-- Encabezado y Popover -->
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase mb-2">Nuestros Productos</h1>
+            <p class="text-muted mb-3">Explora nuestra selección de cafés de especialidad y accesorios de preparación.</p>
+            
+            <!-- Botón con POPOVER informativo -->
+            <button type="button" class="btn btn-dark btn-sm px-3"
+                data-bs-toggle="popover"
+                data-bs-placement="bottom"
+                data-bs-trigger="focus"
+                data-bs-title="Política de Tueste y Envío"
+                data-bs-content="Tostamos cada semana y realizamos envíos a todo el país con empaque con válvula desgasificadora.">
+                <i class="bi bi-truck me-1"></i> Información de Envío
+            </button>
+        </div>
+        <!-- NAVEGACIÓN POR 2 PESTAÑAS (TABS) -->
+        <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active fw-semibold" id="cafe-tab" data-bs-toggle="tab" data-bs-target="#cafe-pane" type="button" role="tab" aria-controls="cafe-pane" aria-selected="true">
+                    <i class="bi bi-cup-hot me-1"></i> Postres Artesanales
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link fw-semibold" id="accesorios-tab" data-bs-toggle="tab" data-bs-target="#accesorios-pane" type="button" role="tab" aria-controls="accesorios-pane" aria-selected="false">
+                    <i class="bi bi-stars text-warning me-1"></i> Café y Bebidas
+                </button>
+            </li>
+        </ul>
+      <!-- CONTENIDO DE LAS PESTAÑAS -->
+        <div class="tab-content" id="tiendaTabsContent">        
+            <!-- PESTAÑA 1: CAFÉ EN GRANO (Grilla de 3 columnas) -->
+            <div class="tab-pane fade show active" id="cafe-pane" role="tabpanel" aria-labelledby="cafe-tab" tabindex="0">
+                <h4 class="fw-bold mb-4">Postres</h4>           
+                <div class="row row-cols-1 row-cols-md-3 g-4">                
+                    <!-- Producto 1 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0 rounded-3 overflow-hidden">
+                            <img src="img/suspiro-limeña.jpg" class="card-img-top img-fluid producto-img" alt="suspiro-limeña">
+                            <div class="card-body text-center d-flex flex-column">
+                                <h5 class="card-title fw-bold">SUSPIRO A LA LIMEÑA</h5>
+                                <p class="card-text text-muted small flex-grow-1">Dulce de manjar blanco tradicional coronado con merengue al oporto y canela en polvo.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-3">
+                                    <span class="precio-texto fw-bold fs-5">S/ 15.00</span>
+                                    <div class="d-flex gap-2">
+                                    <!-- Tooltip -->
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Tueste medio • Altura: 1,850 m s. n. m.">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <!-- Botón Modal Ficha -->
+                                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto1">
+                                        Ficha
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Producto 2 -->
+                <div class="col">
+                <div class="card h-100 shadow-sm border-0 rounded-3 overflow-hidden">
+                    <img src="img/mousse-chocolate.jpg" class="card-img-top img-fluid producto-img" alt="mousse-chocolate">
+                    <div class="card-body text-center d-flex flex-column">
+                    <h5 class="card-title fw-bold">Mousse de Chocolate</h5>
+                    <p class="card-text text-muted small flex-grow-1">Textura aireada e intensa elaborada con cacao peruano fino de aroma y virutas de chocolate.</p>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-3">
+                        <span class="precio-texto fw-bold fs-5">S/ 17.00</span>
+                        <div class="d-flex gap-2">
+                        <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Tueste medio-claro • Proceso lavado">
+                            <i class="bi bi-info-circle"></i>
+                        </button>
+                        <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto2">
+                            Ficha
+                        </button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+                <!-- Producto 3 -->
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border-0 rounded-3 overflow-hidden">
+                        <img src="img/tiramisu.jpg" class="card-img-top img-fluid producto-img" alt="tiramisu">
+                        <div class="card-body text-center d-flex flex-column">
+                            <h5 class="card-title fw-bold">Tiramisú Clásico al Espresso</h5>
+                            <p class="card-text text-muted small flex-grow-1">Capas de bizcotelas bañadas en café espresso de especialidad, crema suave de queso mascarpone y cacao amargo.</p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-3">
+                                <span class="precio-texto fw-bold fs-5">S/ 19.00</span>
+                                <div class="d-flex gap-2">
+                                    <button type="button" class="btn btn-primary btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Edición Reserva • Puntaje SCA 86+">
+                                        <i class="bi bi-info-circle"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto3">
+                                        Ficha
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- PESTAÑA 2: MÉTODOS Y ACCESORIOS (Grilla de 3 columnas) -->
+        <div class="tab-pane fade" id="accesorios-pane" role="tabpanel" aria-labelledby="accesorios-tab" tabindex="0">
+            <h4 class="fw-bold mb-4">Café</h4>          
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+            <!-- Accesorio 1 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 rounded-3 overflow-hidden">
+                    <img src="img/capuccino.jpg" class="card-img-top img-fluid producto-img" alt="capuccino">
+                    <div class="card-body text-center d-flex flex-column">
+                    <h5 class="card-title fw-bold">Cappuccino Clásico</h5>
+                    <p class="card-text text-muted small flex-grow-1"> Espresso doble de origen peruano coronado con leche cremada sedosa y espuma aterciopelada.</p>
+                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-3">
+                    <span class="precio-texto fw-bold fs-5">S/ 11.00</span>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

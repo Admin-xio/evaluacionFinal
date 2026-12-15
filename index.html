@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <title>Dulce Locura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom py-2">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <i class="fa-solid fa-mug-hot"></i> Dulce Locura 
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavegacion">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="nosotros.html">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="tienda.html">Tienda</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link text-muted" href="noticias.html">Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- CAROUSEL -->
+    <div id="carruselPrincipal" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/portada1.jpg" class="d-block w-100 img-banner" alt="portada1">
+            </div>
+            <div class="carousel-item">
+                <img src="img/portada2.jpg" class="d-block w-100 img-banner" alt="portada2">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselPrincipal" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselPrincipal" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <!-- BIENVENIDA -->
+    <section class="container text-center my-5">
+        <h1 class="fw-bold text-uppercase">Dulce Locura</h1>
+        <p class="text-muted">Repostería artesanal hecha con pasión, recetas caseras y el toque perfecto de dulzura.</p>
+        <div class="d-flex justify-content-center gap-2 mt-3">
+            <a href="contacto.html" class="btn btn-success px-3">
+                <i class="fa-solid fa-comment-dots"></i>Haz tu pedido
+            </a>
+            <a href="blog.html" class="btn btn-outline-secondary px-3">Conoce nuestra historia</a>
+        </div>
+    </section>
+    <!-- SECCIÓN INFORMATIVA Y PROMOCIÓN -->
+    <section class="container my-5">
+        <div class="row g-4 align-items-stretch">
+            <!-- Tarjeta izquierda -->
+            <div class="col-md-5">
+                <div class="card h-100 text-center p-4 shadow-sm border-light">
+                    <div class="card-body d-flex flex-column justify-content-center align-items-center">
+                        <i class="fa-solid fa-award text-warning fs-1 mb-2"></i>
+                        <h5 class="fw-bold">Horneado diario</h5>
+                        <p class="text-muted small mb-0">Recetas caseras preparadas cada mañana para garantizar frescura y sabor.</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Banner oscuro derecha -->
+            <div class="col-md-7">
+                <div class="card h-100 bg-dark text-white p-4 shadow-sm">
+                    <div class="card-body d-flex flex-column justify-content-center">
+                        <span class="text-warning fw-bold small text-uppercase mb-1">Antojo de Temporada</span>
+                        <h3 class="fw-bold">Combo Dulce Locura</h3>
+                        <p class="text-light small">Disfruta cualquier postre de nuestra carta con topping extra y bebida fría o caliente.</p>
+                        <div class="d-flex gap-2 mt-2">
+                            <button type="button" class="btn btn-light btn-sm fw-semibold">Individual</button>
+                            <button type="button" class="btn btn-outline-light btn-sm">Para Compartir</button>
+                            <button type="button" class="btn btn-outline-light btn-sm">Caja Especial</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAVORITOS DE LA CASA (CARDS) -->
+    <section class="container my-5">
+        <h2 class="text-center fw-bold text-uppercase mb-4">FAVORITOS DE LA CASA</h2>
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="img/tiramisu.jpg" class="card-img-top img-producto" alt="Espresso Clásico">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-uppercase">TIRAMISU</h5>
+                        <p class="card-text text-muted small">El clásico italiano con crema sedosa, toque de espresso y cacao puro.</p>
+                        <a href="contacto.html" class="btn btn-primary w-100 mt-auto">Pedir ahora</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="img/mousse-chocolate.jpg" class="card-img-top img-producto" alt="Capuchino Cremoso">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-uppercase">MOUSSE DE CHOCOLATE</h5>
+                        <p class="card-text text-muted small">Suave nube de chocolate semi-amargo que se derrite en cada cucharada.</p>
+                        <a href="contacto.html" class="btn btn-outline-secondary w-100 mt-auto">Pedir ahora</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col-md-4">
+                <div class="card h-100 text-center shadow-sm">
+                    <img src="img/suspiro-limeña.jpg" class="card-img-top img-producto" alt="suspiro-limeña">
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title fw-bold text-uppercase">SUSPIRO A LA LIMEÑA</h5>
+                        <p class="card-text text-muted small">Tradición peruana con manjar cremoso y merengue flameado con canela.</p>
+                        <a href="contacto.html" class="btn btn-info text-white w-100 mt-auto">Más información</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-3 mt-5">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+            <div class="small">
+                <i class="fa-solid fa-mug-hot"></i> Dulce Locura — Todos los derechos reservados
+            </div>
+            <div class="d-flex gap-2">
+                <a href="index.html" class="btn btn-outline-light btn-sm">Inicio</a>
+                <a href="nosotros.html" class="btn btn-outline-light btn-sm">Nosotros</a>
+                <a href="contacto.html" class="btn btn-outline-light btn-sm">Contactos</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

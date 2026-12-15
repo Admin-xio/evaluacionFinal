@@ -1,0 +1,150 @@
+html{
+    scroll-behavior: smooth;
+}
+/* Controla la altura y el recorte de la imagen principal del carrusel */
+.img-banner {
+    height: 360px;
+    object-fit: cover;
+}
+
+/* Mantiene todas las imágenes de las tarjetas del mismo tamaño sin deformarlas */
+.img-producto {
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Estilo sutil para los títulos principales */
+h1, h2 {
+    letter-spacing: 0.5px;
+}
+
+
+
+
+.pagina-nosotros .seccion-scroll {
+    scroll-margin-top: 90px;
+}
+
+.pagina-nosotros .img-historia {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.pagina-nosotros .img-equipo {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+}
+
+
+
+
+
+
+
+.pagina-tienda {
+  background-color: #f8f9fa;
+}
+
+.pagina-tienda .producto-img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.pagina-tienda .precio-texto {
+  color: #198754; /* Verde Bootstrap similar a la captura */
+}
+
+.pagina-tienda .nav-tabs .nav-link {
+  color: #0d6efd;
+}
+
+.pagina-tienda .nav-tabs .nav-link.active {
+  color: #212529;
+  background-color: #ffffff;
+  border-color: #dee2e6 #dee2e6 #ffffff;
+}
+
+
+
+
+
+
+.pagina-contacto {
+    background-color: #f8f9fa;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.pagina-contacto .imagen-local {
+    height: 175px;
+    object-fit: cover;
+}
+
+.pagina-contacto footer.bg-dark {
+    background-color: #212529 !important;
+}
+.pagina-contacto .imagen-local {
+    height: 185px;
+    object-fit: cover;
+}
+
+
+
+
+.pagina-blog {
+    background-color: #f8f9fa;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Ajuste uniforme de las imágenes horizontales */
+.pagina-blog .imagen-blog {
+    min-height: 220px;
+    max-height: 240px;
+    object-fit: cover;
+}
+
+/* Efecto sutil al pasar el cursor por las entradas */
+.pagina-blog .tarjeta-blog {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pagina-blog .tarjeta-blog:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.pagina-blog footer.bg-dark {
+    background-color: #212529 !important;
+}
+
+
+
+
+
+.pagina-noticias {
+    background-color: #f8f9fa;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.pagina-noticias .nav-tabs .nav-link {
+    border: none;
+    background-color: transparent;
+}
+
+.pagina-noticias .nav-tabs .nav-link.active {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-bottom-color: #ffffff;
+}
+
+.pagina-noticias .accordion-button:not(.collapsed) {
+    background-color: #e7f1ff;
+    color: #0c63e4;
+}
+
+/* Asegura que el footer siempre se muestre correctamente */
+.pagina-noticias footer.bg-dark {
+    display: block !important;
+    background-color: #212529 !important;
+}
